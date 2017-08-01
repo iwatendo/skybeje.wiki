@@ -1,4 +1,4 @@
-## 一般的なサービスの場合 ##
+## 一般的なWebサービスの場合 ##
 * 一般的なWebサービスの場合、以下のようなイメージの構成になっています。
 * サーバー側にデータベースがあり、クライアントの各種データを管理しています。
 * ![Skyway ApiKey](https://github.com/iwatendo/skybeje/wiki/images/architecture-1.png)
