@@ -1,7 +1,7 @@
 # SkyWayの設定 #
 * Skybejeは[SkyWay](https://nttcom.github.io/skyway/)を使用しています。
 * Skywayに登録し、APIキーを取得する必要があります。
-* ![Skyway ApiKey](https://github.com/iwatendo/skybeje/wiki/Image/skyway-apikey.png)
+* ![Skyway ApiKey](https://github.com/iwatendo/skybeje/wiki/images/skyway-apikey.png)
 * APIキーは複数取得できるので、開発用とリリース用の２つ取得して別々に設定します。
 * 画像の上段が開発用のAPIキーで、下段がリリース用のAPIキーです。
 * 開発用のAPIキーには、ローカル環境での確認用にlocalhostを設定します。
