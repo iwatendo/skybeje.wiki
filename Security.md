@@ -1,3 +1,7 @@
+## WebRTCについて ##
+ * Skybejeの土台となっているWebRTCという技術は
+ * 多くのメジャーなサービス(Facebookメッセンジャー/Googleハングアウト/ Skype for Web等）で使用されており
+ * 通信の暗号化や様々なセキュリティ対策がされています。
 ## WebRTCのセキュリティについて ##
 * Skybejeは、[SkyWay](http://nttcom.github.io/skyway/)を利用してWebRTCを実現しています。
 * WebRTCのセキュリティについての詳細は、以下のページを参照してください。
