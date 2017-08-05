@@ -4,7 +4,7 @@
 ## 一般的なWebサービスの場合 ##
 * 一般的なWebサービスの場合、以下のようなイメージの構成になっています。
 * サーバー側にデータベースがあり、クライアントの各種データを管理しています。
-* ![Skyway ApiKey](https://github.com/iwatendo/skybeje/wiki/images/architecture-1.png)
+* ![Skyway Architecture](https://github.com/iwatendo/skybeje/wiki/images/architecture-1.png)
 ## Skybejeの場合 ##
 * ホームインスタンスが、一般的なWebサービスのサーバーの役割をします。
 * 利用したい時にだけ、**ブラウザ上に起動**させるイメージです。
@@ -13,7 +13,7 @@
 * プロフィール情報等は、各ユーザーの端末に保存されます。
 * 他のユーザーが立てたホームインスタンスでもプロフィール等の情報はそのまま利用できます。
 * 但し、システムの性質上、大人数での利用には向いていません。（数人での利用が適正）
-* ![Skyway ApiKey](https://github.com/iwatendo/skybeje/wiki/images/architecture-2.png)
+* ![Skyway Architecture](https://github.com/iwatendo/skybeje/wiki/images/architecture-2.png)
 * ※１　厳密にはウェブサーバーの他に、Skyway(WebRTC)のサーバーにアクセスします。
 * ※２　ホームインスタンスとクライアントは同一端末で起動できます。
 * ※３　クライアント間の通信も行っています。
