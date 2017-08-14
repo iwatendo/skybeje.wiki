@@ -4,7 +4,7 @@
 ![Skyway Security](https://github.com/iwatendo/skybeje/wiki/images/security.png)
 
 ## 「Ａ」Webサーバーのセキュリティ ##
-SSLでの暗号化通信をしています。この部分については一般的なWebサイトのセキュリティと同じであり、詳細な説明は省略します。また、HTMLやJavaScript等のファイルが配置されているだけであり、Webサーバーでの処理や、Webサーバー側でユーザーの情報を保存する事はありません。
+SSLでの暗号化通信をしています。この部分については一般的なWebサイトのセキュリティと同じであり、詳細な説明は省略します。また、HTMLやJavaScript等のファイルが配置されているだけであり、Webサーバーでの処理はありません。また、Webサーバー側でユーザーの情報を保存する事はありません。
 
 ## 「Ｂ」WebRTCのセキュリティ ##
 本サービスは、[SkyWay](http://nttcom.github.io/skyway/)を利用してWebRTCを実現しています。<br>
