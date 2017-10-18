@@ -1,4 +1,4 @@
-本サービスはα版ですが、本サービスの土台となっているWebRTCのセキュリティ対策 及び ブラウザのセキュリティ対策により、安心してご利用できます。<br>
+本サービスの土台となっているWebRTCのセキュリティ対策及びブラウザのセキュリティ対策によって、安心してご利用できます。<br>
 <br>
 ## Skybejeのセキュリティについて ##
 ![Skyway Security](https://github.com/iwatendo/skybeje/wiki/images/security.png)
