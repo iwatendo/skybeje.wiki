@@ -7,7 +7,7 @@
 SSLでの暗号化通信をしています。この部分については一般的なWebサイトのセキュリティと同じであり、詳細な説明は省略します。また、HTMLやJavaScript等のファイルが配置されているだけであり、Webサーバーでの処理はありません。また、Webサーバー側でユーザーの情報を保存する事はありません。
 
 ## 「Ｂ」WebRTCのセキュリティ ##
-本サービスは、[SkyWay](http://nttcom.github.io/skyway/)を利用してWebRTCを実現しています。<br>
+本サービスは、[SkyWay](https://webrtc.ecl.ntt.com/)を利用してWebRTCを実現しています。<br>
 WebRTCは多くのメジャーなサービス(Facebookメッセンジャー/Googleハングアウト/ Skype for Web等）で使用されてる、実績がある技術です。<br>
 通信の暗号化や、様々なセキュリティ対策がされています。<br>
 WebRTCのセキュリティの詳細については、以下のページを参照してください。<br>
