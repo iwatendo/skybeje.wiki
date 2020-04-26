@@ -1,1 +1,5 @@
-![Skybeje](https://github.com/iwatendo/skybeje/blob/master/src/Page/Image/logo.png)
+ * [Architecture](https://github.com/iwatendo/skybeje/wiki/Architecture)
+ * [Security](https://github.com/iwatendo/skybeje/wiki/Security)
+ * [Skywayの設定](https://github.com/iwatendo/skybeje/wiki/Skyway%E3%81%AE%E8%A8%AD%E5%AE%9A)
+ * [Terms of Service](https://github.com/iwatendo/skybeje/wiki/Terms-of-Service)
+ * [開発環境構築](https://github.com/iwatendo/skybeje/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
